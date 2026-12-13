@@ -1,1 +1,1 @@
-// Тестирование git commit --amend
+// Тестирование git commit --amend - 2
